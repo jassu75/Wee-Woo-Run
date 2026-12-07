@@ -4,7 +4,7 @@
 
 Wee Woo Run is a stylized 3D arcade driving game built in Unity. After stealing a device that switches between Day and Night, you race through city streets, mountain passes, coastal roads, black ice and desert storms with the police on your tail. The car drives forward automatically; you steer, read the road and switch worlds to create a way through.
 
-![City level artwork: a maroon getaway car pursued by police through illuminated streets](Assets/Resources/WorldShiftLevelCards/City.png)
+![City level artwork: a maroon getaway car pursued by police through illuminated streets](Docs/Images/City.png)
 
 *Illustrated City destination card used in the game.*
 
@@ -30,11 +30,11 @@ The following in-game Training graphics illustrate switching and jumping:
 
 **Switch worlds**
 
-![Training sign showing Space switching a Day barrier into an open Night road](./Assets/Resources/WorldShiftTrainingSigns/Switch.png)
+![Training sign showing Space switching a Day barrier into an open Night road](Docs/Images/TrainingSwitch.png)
 
 **Switch during a jump**
 
-![Training sign showing a car launching in Day and switching to Night before landing](./Assets/Resources/WorldShiftTrainingSigns/Ramp.png)
+![Training sign showing a car launching in Day and switching to Night before landing](Docs/Images/TrainingRamp.png)
 
 ## Explore the levels
 
@@ -44,31 +44,31 @@ Start with **0 — Training** to learn steering, world switching, freezing hazar
 
 The stolen-device story begins with a police chase through city streets. Weave through traffic and switch past roadblocks.
 
-![City destination artwork](./Assets/Resources/WorldShiftLevelCards/City.png)
+![City destination artwork](Docs/Images/City.png)
 
 ### 2 — Mountain / Rockslide Pass
 
 Rolling boulders, crossing goats, exposed guardrail gaps, police drones and eagles over deep gorges.
 
-![Mountain destination artwork](./Assets/Resources/WorldShiftLevelCards/Mountain.png)
+![Mountain destination artwork](Docs/Images/Mountain.png)
 
 ### 3 — Ocean
 
 Coastal roads, helicopter missiles, optional homing rockets and giant dolphins crossing your jumps. Reach the ferry to escape.
 
-![Ocean destination artwork](./Assets/Resources/WorldShiftLevelCards/Ocean.png)
+![Ocean destination artwork](Docs/Images/Ocean.png)
 
 ### 4 — Snow
 
 Black ice carries your slide until you countersteer, while barriers and traffic demand quick world switches.
 
-![Snow destination artwork](./Assets/Resources/WorldShiftLevelCards/Snow.png)
+![Snow destination artwork](Docs/Images/Snow.png)
 
 ### 5 — Desert
 
 Canyon bends, camel caravans, tumbleweeds, airborne vultures and a sandstorm lead into the final getaway.
 
-![Desert destination artwork](./Assets/Resources/WorldShiftLevelCards/Desert.png)
+![Desert destination artwork](Docs/Images/Desert.png)
 
 **Reset Level Progress** in the Editor clears saved completion.
 

@@ -1,0 +1,2 @@
+# README images must be ordinary Git files so previews do not depend on Git LFS.
+*.png -filter -diff -merge -text
