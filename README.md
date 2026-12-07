@@ -4,9 +4,9 @@
 
 Wee Woo Run is a stylized 3D arcade driving game built in Unity. After stealing a device that switches between Day and Night, you race through city streets, mountain passes, coastal roads, black ice and desert storms with the police on your tail. The car drives forward automatically; you steer, read the road and switch worlds to create a way through.
 
-![City level artwork: a maroon getaway car pursued by police through illuminated streets](Docs/Images/City.png)
+![Actual City gameplay with the player car and road obstacles](Docs/Images/City.png)
 
-*Illustrated City destination card used in the game.*
+*Gameplay captured in Unity.*
 
 ## Run locally
 
@@ -26,49 +26,39 @@ Wee Woo Run is a stylized 3D arcade driving game built in Unity. After stealing 
 - Beating a level saves your completion and plays a themed getaway scene. Completed levels remain replayable; Desert closes the campaign with a story finale.
 - Every regular level section ends with a big ramp: launch in one world, switch in the air, land in the other. After a successful landing, the recovery deck exists in both worlds and Space responds immediately. Landings normally save a checkpoint; Desert places checkpoints before its toughest challenges.
 
-The following in-game Training graphics illustrate switching and jumping:
-
-**Switch worlds**
-
-![Training sign showing Space switching a Day barrier into an open Night road](Docs/Images/TrainingSwitch.png)
-
-**Switch during a jump**
-
-![Training sign showing a car launching in Day and switching to Night before landing](Docs/Images/TrainingRamp.png)
-
 ## Explore the levels
 
-Start with **0 — Training** to learn steering, world switching, freezing hazards and jumping. Then choose any destination. The images below are the game's illustrated destination cards.
+Start with **0 — Training** to learn steering, world switching, freezing hazards and jumping. Then choose any destination. The screenshots below show the actual game running in Unity.
 
 ### 1 — City
 
 The stolen-device story begins with a police chase through city streets. Weave through traffic and switch past roadblocks.
 
-![City destination artwork](Docs/Images/City.png)
+![City gameplay at Night](Docs/Images/CityNight.png)
 
 ### 2 — Mountain / Rockslide Pass
 
 Rolling boulders, crossing goats, exposed guardrail gaps, police drones and eagles over deep gorges.
 
-![Mountain destination artwork](Docs/Images/Mountain.png)
+![Mountain gameplay with rockslide hazards](Docs/Images/Mountain.png)
 
 ### 3 — Ocean
 
 Coastal roads, helicopter missiles, optional homing rockets and giant dolphins crossing your jumps. Reach the ferry to escape.
 
-![Ocean destination artwork](Docs/Images/Ocean.png)
+![Ocean coastal gameplay](Docs/Images/Ocean.png)
 
 ### 4 — Snow
 
 Black ice carries your slide until you countersteer, while barriers and traffic demand quick world switches.
 
-![Snow destination artwork](Docs/Images/Snow.png)
+![Snow gameplay on an icy road](Docs/Images/Snow.png)
 
 ### 5 — Desert
 
 Canyon bends, camel caravans, tumbleweeds, airborne vultures and a sandstorm lead into the final getaway.
 
-![Desert destination artwork](Docs/Images/Desert.png)
+![Desert gameplay on a canyon road](Docs/Images/Desert.png)
 
 **Reset Level Progress** in the Editor clears saved completion.
 
