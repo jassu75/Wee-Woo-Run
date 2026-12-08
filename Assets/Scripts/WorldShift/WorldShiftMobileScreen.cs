@@ -7,7 +7,19 @@ namespace Outlaws.WorldShift
     /// <summary>Fit the original landscape presentation inside the phone's safe area, without cropping.</summary>
     public sealed class WorldShiftMobileScreen : MonoBehaviour
     {
-        public static bool Active => Application.isMobilePlatform || Touchscreen.current != null;
+        public static bool Active
+        {
+            get
+            {
+#if UNITY_EDITOR
+                // Allow the Device Simulator and synthetic touch devices used by Editor tests.
+                return Application.isMobilePlatform || Touchscreen.current != null;
+#else
+                // WebGL can expose a Touchscreen on desktop, so device presence is not a mobile check.
+                return Application.isMobilePlatform;
+#endif
+            }
+        }
         public static Rect FitArea(Rect available)
         {
             const float aspect = 1280f / 720f;
