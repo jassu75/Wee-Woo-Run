@@ -2,7 +2,7 @@
 
 GitHub Pages serves this branch. Game source remains on `main`.
 
-- Current release: `releases/2026-12-07-e85c95f/`, built with Unity 6000.3.23f1 from source commit `e85c95f39fb5da395cea84dc794a7889889af04b`.
+- Current release: `releases/2026-12-07-a0ad3e9/`, built with Unity 6000.3.23f1 from source commit `a0ad3e92183590b1fad11a5e97832b7874e6ee57`.
 - Preserved earlier build: `beta-progress/`.
 - Original alpha: https://drewcarroll.github.io/wee-woo-run/alpha/ (hosted separately).
 
