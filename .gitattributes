@@ -1,1 +1,2 @@
 * -filter
+/releases/** -text

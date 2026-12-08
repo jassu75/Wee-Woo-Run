@@ -1,0 +1,11 @@
+{
+  "game": "Wee Woo Run",
+  "sourceCommit": "e85c95f39fb5da395cea84dc794a7889889af04b",
+  "unity": "6000.3.23f1",
+  "builtAtUtc": "2026-12-08T01:39:10.3346635Z",
+  "scenes": [
+    "WorldShift_Menu",
+    "City_WorldShift"
+  ],
+  "compression": "Gzip with decompression fallback"
+}

@@ -1,13 +1,11 @@
-# Wee Woo Run — published builds
+# Wee Woo Run — published WebGL builds
 
-GitHub Pages serves the root of the `gh-pages` branch. Game source remains on `main`.
+GitHub Pages serves this branch. Game source remains on `main`.
 
-- `beta-progress/`: Unity 6000.3.23f1 WebGL release build, source commit `1b07a54`.
-- Original alpha: https://drewcarroll.github.io/wee-woo-run/alpha/ (hosted separately, unchanged).
+- Current release: `releases/2026-12-07-e85c95f/`, built with Unity 6000.3.23f1 from source commit `e85c95f39fb5da395cea84dc794a7889889af04b`.
+- Preserved earlier build: `beta-progress/`.
+- Original alpha: https://drewcarroll.github.io/wee-woo-run/alpha/ (hosted separately).
 
-## Preserve assignment builds
+The root redirects to the current release. Preserve existing release folders when publishing future builds.
 
-Publish each future milestone in a new folder. Do not replace previous milestone folders.
-Build all enabled scenes, beginning with Env_City. Use Gzip compression with decompression fallback enabled for GitHub Pages. Commit the actual build files here, not Git LFS pointers. Keep `.nojekyll` at this branch's root.
-
-Analytics build tag for this release: `beta-progress-1b07a54`.
+The current build starts at `WorldShift_Menu` and includes the shared `City_WorldShift` gameplay scene for Training and all five destinations. It uses Gzip compression with Unity decompression fallback for static hosting. Build files are ordinary Git blobs rather than Git LFS pointers; `.nojekyll` disables Jekyll processing.
