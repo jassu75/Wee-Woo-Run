@@ -2,6 +2,8 @@
 
 **Steal a device. Switch the world. Lose the police.**
 
+**[Play in your browser](https://jassu75.github.io/Wee-Woo-Run/)** · **[Download the WebGL build](https://github.com/jassu75/Wee-Woo-Run/releases/latest)**
+
 Wee Woo Run is a single-player 3D arcade driving game built in Unity. A stolen device lets you switch between Day and Night, turning a police chase into a moving puzzle: the road stays the same, but the obstacles ahead change with the world. Your car drives forward automatically. You steer, choose when to switch and launch across gaps while the police stay on your tail.
 
 The getaway spans five destinations, each with its own scenery, hazards, music and escape sequence. Learn the rules in Training, then take on any level from the start.
